@@ -85,3 +85,66 @@ body{background:linear-gradient(180deg,#f5f9ff 0%,#fbfcff 48%,#f8fbff 100%)}
 .matching-promo{width:100%;display:flex;align-items:center;gap:16px;text-align:left;padding:17px 20px;margin:16px 0 4px;border:1px solid #dce9f7;border-radius:18px;background:linear-gradient(105deg,#eef7ff,#f4efff);color:#294764;box-shadow:0 8px 22px #3a5b7c10;transition:.2s}.matching-promo:hover{transform:translateY(-3px);box-shadow:0 13px 28px #3458791b}.matching-promo-art{width:62px;height:62px;display:grid;place-items:center;border-radius:18px;background:#fff;font-size:34px;box-shadow:0 5px 14px #314f6b12}.matching-promo>span:nth-child(2){flex:1}.matching-promo small,.matching-promo b,.matching-promo em{display:block}.matching-promo small{font-size:9px;letter-spacing:1.2px;font-weight:900;color:#7b8fac}.matching-promo b{font-size:15px;margin:5px 0}.matching-promo em{font-size:10px;color:#75869a;font-style:normal}.matching-promo strong{display:flex;align-items:center;gap:4px;font-size:10px;color:#3477bb;white-space:nowrap}
 .matching-stage{margin-top:18px;padding:22px;border-radius:22px;background:radial-gradient(circle at 90% 5%,#fff7d8 0,transparent 28%),linear-gradient(145deg,#eff8ff,#f5f0ff);border:1px solid #e4eaf5;min-height:490px}.matching-intro{display:flex;align-items:center;gap:15px;max-width:650px;margin:28px auto 17px}.matching-mascot{width:70px;height:70px;display:grid;place-items:center;border-radius:22px;background:#fff;font-size:43px;box-shadow:0 8px 18px #314f6b15;flex:none}.matching-intro h2{font-size:18px;color:#2c4968;margin:0 0 5px}.matching-intro p{font-size:11px;color:#74869b;line-height:1.6;margin:0}.matching-stats{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:18px 0}.matching-stats span{padding:8px 13px;background:#ffffffc9;border:1px solid #e8edf4;border-radius:20px;color:#71839a;font-size:10px}.matching-stats b{color:#345b83}.matching-grid{max-width:740px;margin:0 auto;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.matching-card{min-height:88px;padding:12px;border:2px solid #e3eaf3;border-radius:16px;background:linear-gradient(145deg,#fff,#f8fbff);color:#3c5876;font-size:13px;font-weight:800;box-shadow:0 6px 15px #35516e0c;transition:transform .16s,border-color .16s,background .16s}.matching-card:not(:disabled):hover{transform:translateY(-3px);border-color:#9fc4e9}.matching-card.selected{border-color:#70a6dc;background:#e9f4ff;box-shadow:0 0 0 3px #dceeff}.matching-card.matched{border-color:#a6dfbc;background:linear-gradient(145deg,#e9f9ef,#d8f3e3);color:#34835a;opacity:1}.match-message{max-width:740px;margin:17px auto 0;padding:15px;border-radius:14px;background:#fff1e8;color:#9b603e}.match-message.success{background:#eaf8ef;color:#327d52}.match-message b{font-size:13px}.match-message p{font-size:11px;line-height:1.6;color:#64798d}.match-message .btn{margin-right:6px}
 @media(max-width:600px){.matching-promo{padding:13px;gap:10px}.matching-promo-art{width:48px;height:48px;font-size:27px}.matching-promo em{font-size:9px}.matching-promo strong{font-size:9px}.matching-stage{padding:13px}.matching-intro{align-items:flex-start;margin:20px auto 14px}.matching-mascot{width:52px;height:52px;font-size:32px;border-radius:16px}.matching-intro h2{font-size:15px}.matching-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.matching-card{min-height:78px;font-size:11px;padding:8px}}
+
+/* Adventure arcade art direction: less classroom, more play */
+:root{--academy-ink:#27395d;--academy-blue:#5b75e8;--academy-soft:#f7f5ff}
+body{background:#f7f7ff}
+.main-content{background:radial-gradient(circle at 8% 10%,#ffe9f2 0,transparent 23%),radial-gradient(circle at 95% 38%,#e2f6ff 0,transparent 25%),#f9f8ff;background-size:auto}
+.sidebar{background:linear-gradient(180deg,#fff8fc,#f4f5ff);border-right:1px solid #f0eaf6}
+.nav-label{color:#a18cae;letter-spacing:1.5px}
+.nav-item{border-radius:13px;margin:3px 8px;width:calc(100% - 16px);font-weight:700}
+.nav-item.active{background:linear-gradient(100deg,#ffe6f0,#eeeaff);color:#7552b9;box-shadow:none}
+.nav-item:hover{background:#fff0f6;color:#a14d83}
+.hero{min-height:350px;border:0;border-radius:28px;background:radial-gradient(circle at 78% 18%,#ffb8d1 0 8%,transparent 8.5%),radial-gradient(circle at 90% 80%,#ffd36e 0 7%,transparent 7.5%),linear-gradient(118deg,#625be7 0%,#8c65e9 48%,#ed83b7 100%);box-shadow:0 20px 45px #7956bb30;overflow:hidden}
+.hero:before{width:340px;height:340px;right:14%;top:-170px;background:#ffffff18}
+.hero:after{width:220px;height:220px;right:38%;bottom:-160px;border:2px dashed #ffffff45}
+.hero-pill{background:#ffffff24;border:1px solid #ffffff35;border-radius:30px;color:#fff}
+.hero h1{font-size:clamp(35px,4.4vw,54px);line-height:1.08;letter-spacing:-1.5px;color:white}
+.hero h1 span{color:#ffe68d;text-shadow:0 3px 0 #b55c9a55}
+.hero-copy>p{color:#f6edff;max-width:440px;line-height:1.8}
+.hero .btn-primary{background:#ffdc78;color:#634a8c;box-shadow:0 7px 0 #bd8a59;font-weight:900}
+.hero .btn-light{background:#ffffff28;color:white;border:1px solid #ffffff55}
+.hero-book{width:170px;height:170px;border-radius:38px;background:linear-gradient(145deg,#ffe98d,#ffad8c);color:#8356a5;border:5px solid #ffffff70;box-shadow:0 18px 35px #382b7955;transform:rotate(8deg)}
+.hero-fox{font-size:78px;right:29%;bottom:20px;filter:drop-shadow(0 8px 3px #3e2e6940)}
+.hero-star{color:#fff1a6}.hero-cloud{filter:grayscale(0);opacity:.95}
+.float-card{border:2px solid #fff;border-radius:16px;color:#7452a0;background:#fffafc}
+.float-card svg{color:#ec9a4b}
+.welcome-row{border:1px solid #f2e6f1;background:linear-gradient(100deg,#fff,#fff5fa);border-radius:20px;box-shadow:0 9px 24px #9c6a9810}
+.welcome-row h2{color:#634a91}.welcome-row p{color:#8a7b9d}
+.subject-grid{gap:17px}
+.subject-card{border:2px solid #fff;border-radius:22px;box-shadow:0 10px 25px #74669b12;min-height:195px}
+.subject-card:after{width:105px;height:105px;right:-28px;bottom:-48px;opacity:.8}
+.subject-card.blue{background:linear-gradient(145deg,#edf5ff,#cfe3ff)}
+.subject-card.orange{background:linear-gradient(145deg,#fff3e7,#ffd8bb)}
+.subject-card.green{background:linear-gradient(145deg,#eafff3,#c8f1d9)}
+.subject-card.purple{background:linear-gradient(145deg,#f5edff,#e0d1ff)}
+.subject-icon{width:58px;height:58px;border-radius:20px;box-shadow:0 7px 15px #3c4c7318}
+.subject-name{font-size:16px;color:#36436a}
+.play-zone{background:linear-gradient(145deg,#fff7fb,#f0f1ff);border:1px solid #f1e5f5;border-radius:24px;padding:22px}
+.play-zone-head h2{font-size:23px;color:#5b4d91}
+.game-teaser-grid{gap:17px}
+.game-teaser{border:2px solid #ffffffa8;border-radius:23px;min-height:215px;padding:21px;box-shadow:0 12px 25px #665b8715}
+.game-teaser b{font-size:19px;color:#3e456d}
+.game-teaser em{background:#ffffff9c;padding:9px 12px;border-radius:20px;margin-top:13px}
+.game-math{background:linear-gradient(145deg,#ffe4a7,#ffbd83)}
+.game-word{background:linear-gradient(145deg,#c9efff,#9bd8f5)}
+.game-logic{background:linear-gradient(145deg,#e5d4ff,#c4a8f4)}
+.arcade-card{border:2px solid #fff;border-radius:24px;min-height:260px;padding:22px}
+.arcade-math{background:linear-gradient(145deg,#fff0c5,#ffd19b)}
+.arcade-word{background:linear-gradient(145deg,#d8f5ff,#b5e4f8)}
+.arcade-logic{background:linear-gradient(145deg,#f0e5ff,#d5c2fa)}
+.arcade-art{width:84px;height:84px;border-radius:27px;background:#ffffff9c;font-size:51px}
+.arcade-card h2{font-size:20px;color:#37446b}
+.daily-mission{border:1px solid #ffe4a1;border-radius:19px}
+.achievement-section{background:#fff;border:1px solid #f0eaf5;border-radius:22px;padding:20px}
+.achievement{border-radius:18px}
+.achievement.unlocked{background:linear-gradient(145deg,#fff2c8,#ffe4a2);border-color:#f5d67c}
+.matching-promo{background:linear-gradient(100deg,#e3f6ff,#f4e8ff);border:2px solid #fff;border-radius:21px}
+.companion-banner{background:linear-gradient(100deg,#ffe8f1,#eee9ff);border:1px solid #f3dced;border-radius:20px}
+.companion-avatar{background:linear-gradient(145deg,#fff2b8,#ffd0a5);font-size:37px}
+.page-title h1{color:#39466e;letter-spacing:-.6px}
+.page-title .eyebrow{color:#a17db2}
+.btn-primary{background:linear-gradient(100deg,#7562e8,#a16de3);border:0;box-shadow:0 5px 0 #5b4bb3;color:#fff}
+.btn-primary:hover{background:linear-gradient(100deg,#6553d6,#925bd8)}
+.panel{border-radius:18px;border-color:#eeeaf5;box-shadow:0 8px 22px #62528a0a}
+@media(max-width:700px){.hero{border-radius:22px;min-height:430px}.hero h1{font-size:37px}.hero-fox{font-size:53px;right:25%;bottom:20px}.hero-book{width:110px;height:110px;border-radius:27px}.subject-card{min-height:165px}.game-teaser{min-height:180px}}
