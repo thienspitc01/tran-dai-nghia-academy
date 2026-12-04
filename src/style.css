@@ -418,3 +418,5 @@ h1,h2,h3,h4{letter-spacing:-.45px}
 .inside-lesson-num{width:34px;height:34px;display:grid;place-items:center;border-radius:10px;background:#edf4fc;color:#2867b2;font-size:12px;font-weight:800}
 .inside-lesson-status{font-size:18px;color:#3975b4;font-weight:800}
 @media(max-width:620px){.support-modal-images{height:145px}.support-modal-copy{padding:20px 18px 24px}.support-modal-copy h2{font-size:21px}}
+
+.support-modal-backdrop{z-index:99999!important;display:grid!important;visibility:visible!important;opacity:1!important}.support-modal{display:block!important;visibility:visible!important;opacity:1!important}.auth-form input{min-width:0;caret-color:#2563a6;user-select:text;-webkit-user-select:text;pointer-events:auto}.auth-form .field>div{position:relative;z-index:1}
