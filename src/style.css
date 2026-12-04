@@ -331,3 +331,31 @@ body{background:#f7f7ff}
 .month-plan-note{padding:18px;margin-top:18px;border-radius:16px;background:#fff8e8;border:1px solid #f1e6c7}
 .month-plan-note b{font-size:12px;color:#806633}.month-plan-note p{font-size:10px;line-height:1.75;color:#77715f;margin:6px 0 0}
 @media(max-width:650px){.month-plan-summary{grid-template-columns:repeat(2,1fr)}.month-day-content{grid-template-columns:1fr}.month-mission{grid-column:auto}.month-day-head{padding:12px}.month-day-number{width:37px;height:37px}}
+
+
+/* Academy refinement: calmer typography, clear learning hierarchy, five doors */
+:root{font-family:'Be Vietnam Pro',sans-serif;color:#20334b;background:#f6f8fb;--navy:#173f75;--blue:#2867b2;--muted:#718096;--line:#e5ebf2}
+body{letter-spacing:-.08px}
+h1,h2,h3,h4{letter-spacing:-.45px}
+.page-title h1{font-size:clamp(25px,3vw,34px);line-height:1.22;letter-spacing:-.8px}
+.page-title p,.page-title .eyebrow{line-height:1.75}
+.nav-item{font-size:12.5px;height:46px}
+.level-doors{gap:17px}
+.level-door-card{border-radius:20px;overflow:hidden;box-shadow:0 8px 24px rgba(31,58,92,.055)}
+.door-art{min-width:142px}
+.door-art>span{font-size:46px}
+.door-body{padding:21px 24px}
+.door-title-row h2{font-size:20px;letter-spacing:-.5px}
+.door-body>p{font-size:12.5px;line-height:1.75;color:#62758c}
+.door-meta{gap:16px;flex-wrap:wrap}
+.door-goal{font-size:12px;line-height:1.7}
+.level-inside-hero{border-radius:20px}
+.inside-subject-card{border-radius:18px}
+.inside-subject-head h3{font-size:16px}
+.inside-lesson-row{padding:15px 16px}
+.inside-lesson-row b{font-size:13px}
+.inside-lesson-row small{font-size:11px;line-height:1.65}
+.academy-welcome h1{letter-spacing:-1.2px}
+.academy-welcome-copy>p{font-size:14px;line-height:1.85}
+.academy-kicker{letter-spacing:1.35px}
+@media(max-width:720px){.door-art{min-width:104px}.door-art>span{font-size:36px}.door-body{padding:16px}.door-title-row h2{font-size:17px}}
