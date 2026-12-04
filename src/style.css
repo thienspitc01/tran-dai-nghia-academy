@@ -477,3 +477,51 @@ h1,h2,h3,h4{letter-spacing:-.45px}
 .mock-rubric{margin-top:12px;padding:13px;border-radius:12px;background:#f5f8fc;color:#51677e;font-size:13px;line-height:1.65}
 .mock-exam-submit{padding:22px;display:grid;gap:12px;margin:20px 0}
 @media(max-width:720px){.mock-layout:has(.mock-card){grid-template-columns:1fr}.mock-stats.panel{grid-template-columns:repeat(3,minmax(0,1fr))}.mock-exam-part{padding:15px}}
+
+/* Parent roadmap and in-page navigation */
+#five-learning-doors{scroll-margin-top:92px}
+.academy-welcome-actions .btn{cursor:pointer}
+.parent-dashboard{margin:22px 0 28px;padding:24px}
+.parent-dashboard-intro{display:flex;align-items:center;gap:15px}
+.parent-dashboard-icon{width:54px;height:54px;border-radius:17px;background:#f2edff;display:grid;place-items:center;font-size:29px;flex:none}
+.parent-dashboard-intro h2{font-size:19px;margin:4px 0;color:#2d3e62}
+.parent-dashboard-intro p,.parent-roadmap-list p,.parent-advice-grid li,.parent-next-step p{font-size:11px;line-height:1.8;color:#78869a}
+.parent-progress-summary{margin:23px 0 17px}
+.parent-progress-number{font-size:34px;font-weight:800;color:#675bd4}
+.parent-progress-track,.parent-roadmap-meter{height:10px;border-radius:20px;background:#eeeaf8;overflow:hidden;margin:8px 0}
+.parent-progress-track i,.parent-roadmap-meter i{display:block;height:100%;border-radius:20px;background:linear-gradient(90deg,#625be7,#ed83b7)}
+.parent-progress-label{display:flex;justify-content:space-between;gap:10px;font-size:10px;color:#718096}
+.parent-dashboard-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:20px 0}
+.parent-dashboard-stats>div{padding:15px;border-radius:13px;background:#f8f7ff}
+.parent-dashboard-stats b,.parent-dashboard-stats small{display:block}
+.parent-dashboard-stats b{font-size:18px;color:#364b78}
+.parent-dashboard-stats small{font-size:9px;color:#8792a5;margin-top:4px}
+.parent-subject-progress{display:grid;grid-template-columns:repeat(2,1fr);gap:14px 22px}
+.parent-subject-progress>div{display:grid;grid-template-columns:1fr auto;gap:5px 10px;font-size:10px;color:#65758a}
+.parent-subject-progress b{color:#455b80}
+.parent-subject-progress i{grid-column:1/-1;height:7px;border-radius:20px;background:#edf0f7;overflow:hidden}
+.parent-subject-progress em{display:block;height:100%;background:linear-gradient(90deg,#8d78e8,#f0a6c9);border-radius:20px}
+.parent-dashboard-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.parent-roadmap{margin:28px 0}
+.parent-roadmap-list{display:grid;gap:12px}
+.parent-roadmap-item{display:flex;align-items:flex-start;gap:15px;padding:18px;border:1px solid #eceaf4;border-radius:16px;background:#fff}
+.parent-roadmap-number{width:37px;height:37px;border-radius:12px;background:#f0edff;color:#685bd0;display:grid;place-items:center;font-weight:800;flex:none}
+.parent-roadmap-copy{flex:1;min-width:0}
+.parent-roadmap-copy h3{font-size:14px;margin:0 0 4px;color:#35456b}
+.parent-roadmap-copy>small{font-size:9px;color:#8995a8}
+.parent-roadmap-copy p{margin:7px 0}
+.parent-roadmap-goal{font-size:10px;color:#596a83;line-height:1.7}
+.parent-roadmap-meter{height:6px;margin:10px 0 5px}
+.parent-roadmap-emoji{font-size:25px}
+.parent-advice-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:13px;margin:24px 0}
+.parent-advice-grid .panel{padding:18px}
+.parent-advice-icon{font-size:25px}
+.parent-advice-grid h3{font-size:13px;color:#394c70}
+.parent-advice-grid ul{padding-left:17px;margin-bottom:0}
+.parent-advice-grid li{margin:7px 0;font-size:10px}
+.parent-next-step{display:flex;align-items:center;justify-content:space-between;gap:15px;padding:20px;border-radius:16px;background:linear-gradient(110deg,#f0edff,#fff0f5);margin:20px 0}
+.parent-next-step h3{font-size:14px;margin:5px 0}
+.parent-next-step p{margin:0}
+.brand-tagline{display:none}
+@media(min-width:1000px){.brand-tagline{display:block;max-width:380px;white-space:normal;line-height:1.35;letter-spacing:0;font-size:9px;color:#8391a5;margin-top:5px}}
+@media(max-width:700px){.parent-dashboard{padding:16px}.parent-dashboard-stats{gap:7px}.parent-dashboard-stats>div{padding:10px}.parent-dashboard-stats b{font-size:15px}.parent-subject-progress,.parent-advice-grid{grid-template-columns:1fr}.parent-next-step{align-items:flex-start;flex-direction:column}.parent-roadmap-item{padding:13px;gap:10px}}
