@@ -460,3 +460,20 @@ h1,h2,h3,h4{letter-spacing:-.45px}
 .admin-students-table td{color:#354b63}
 .admin-tabs{display:flex;flex-wrap:wrap;gap:8px}
 @media(max-width:640px){.admin-students-head{align-items:flex-start;flex-direction:column}.admin-tabs{overflow-x:auto;flex-wrap:nowrap}.admin-tabs button{white-space:nowrap}}
+
+/* Full-length mock exam library */
+.mock-stats.panel{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;padding:18px;margin:18px 0}
+.mock-stats.panel>div{display:grid;gap:4px;text-align:center}
+.mock-stats.panel b{font-size:24px;color:#284e79}
+.mock-stats.panel small{font-size:11px;color:#748398}
+.mock-layout:has(.mock-card) {grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch}
+.mock-card h2{font-size:18px;line-height:1.35}
+.mock-card .mock-stats{display:flex;gap:18px;flex-wrap:wrap;margin:12px 0}
+.mock-exam-part{padding:22px;margin:18px 0}
+.mock-exam-part>.eyebrow{font-weight:850;color:#355e89;margin-bottom:16px}
+.mock-exam-part .question-card{padding:18px 0;border-top:1px solid #e8edf3}
+.mock-exam-part .question-card h3{font-size:15px;line-height:1.65}
+.mock-exam-part textarea{width:100%;max-width:100%;border:1px solid #dce4ed;border-radius:12px;padding:13px;font:inherit;line-height:1.6;resize:vertical}
+.mock-rubric{margin-top:12px;padding:13px;border-radius:12px;background:#f5f8fc;color:#51677e;font-size:13px;line-height:1.65}
+.mock-exam-submit{padding:22px;display:grid;gap:12px;margin:20px 0}
+@media(max-width:720px){.mock-layout:has(.mock-card){grid-template-columns:1fr}.mock-stats.panel{grid-template-columns:repeat(3,minmax(0,1fr))}.mock-exam-part{padding:15px}}
