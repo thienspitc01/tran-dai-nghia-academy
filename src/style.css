@@ -525,3 +525,22 @@ h1,h2,h3,h4{letter-spacing:-.45px}
 .brand-tagline{display:none}
 @media(min-width:1000px){.brand-tagline{display:block;max-width:380px;white-space:normal;line-height:1.35;letter-spacing:0;font-size:9px;color:#8391a5;margin-top:5px}}
 @media(max-width:700px){.parent-dashboard{padding:16px}.parent-dashboard-stats{gap:7px}.parent-dashboard-stats>div{padding:10px}.parent-dashboard-stats b{font-size:15px}.parent-subject-progress,.parent-advice-grid{grid-template-columns:1fr}.parent-next-step{align-items:flex-start;flex-direction:column}.parent-roadmap-item{padding:13px;gap:10px}}
+
+/* Refined Kiến TDN identity */
+.topbar{min-height:78px;height:auto;padding-top:8px;padding-bottom:8px}
+.brand{gap:12px;min-width:0}
+.brand-mark{width:58px;height:58px;flex:0 0 58px;border-radius:15px;background:#f5f7fb;overflow:hidden}
+.brand-mark img{display:block;width:100%;height:100%;object-fit:contain;padding:2px}
+.brand-wording{display:block;min-width:0}
+.brand-wording>b{font-size:15px;line-height:1.15;letter-spacing:.65px;font-weight:800;color:#17365f}
+.brand-wording .brand-academy{font-size:9px;line-height:1.2;letter-spacing:3.2px;font-weight:700;color:#d89418;margin-top:3px}
+.brand-wording .brand-tagline{display:block;max-width:460px;margin-top:5px;font-size:9px;line-height:1.45;letter-spacing:.12px;font-weight:500;color:#718096;white-space:normal}
+@media(max-width:700px){
+ .topbar{height:auto;min-height:62px;padding:6px 12px}
+ .brand{gap:8px}
+ .brand-mark{width:43px;height:43px;flex-basis:43px;border-radius:12px}
+ .brand-wording>b{font-size:12px}
+ .brand-wording .brand-academy{font-size:8px;letter-spacing:2.5px;margin-top:2px}
+ .brand-wording .brand-tagline{display:none}
+ .top-actions{gap:7px}
+}
