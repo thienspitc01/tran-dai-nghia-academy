@@ -359,3 +359,37 @@ h1,h2,h3,h4{letter-spacing:-.45px}
 .academy-welcome-copy>p{font-size:14px;line-height:1.85}
 .academy-kicker{letter-spacing:1.35px}
 @media(max-width:720px){.door-art{min-width:104px}.door-art>span{font-size:36px}.door-body{padding:16px}.door-title-row h2{font-size:17px}}
+
+
+/* Learning door workspace */
+.sidebar{width:190px;padding:24px 14px}
+.sidebar .nav-item{font-size:13px;font-weight:700;background:#edf4ff;color:#2867b2}
+.door-tabs{display:flex;gap:8px;flex-wrap:wrap;margin:22px 0}
+.door-tabs button{border:1px solid #e2e9f2;background:#fff;color:#52647a;border-radius:12px;padding:12px 18px;font-size:13px;font-weight:700}
+.door-tabs button.active{background:#1f5f9f;border-color:#1f5f9f;color:#fff;box-shadow:0 7px 18px #1f5f9f22}
+.door-subject-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.door-content-note,.door-test-panel,.door-practice-head{background:#fff;border:1px solid #e5ebf2;border-radius:18px;padding:22px;margin:18px 0}
+.door-content-note p,.door-practice-head p,.door-test-panel p{color:#687b91;font-size:13px;line-height:1.75}
+.door-practice-head{display:flex;justify-content:space-between;align-items:center;gap:20px}
+.door-practice-head h2{margin:0;font-size:19px}
+.door-practice-head>b{font-size:26px;color:#2867b2}
+.door-practice-list{display:grid;gap:8px;margin:16px 0}
+.door-practice-row{display:grid;grid-template-columns:40px 1fr auto;align-items:center;gap:12px;background:#fff;border:1px solid #e8edf3;border-radius:13px;padding:13px}
+.door-practice-row>span{color:#8193a7;font-weight:800}
+.door-practice-row b,.door-practice-row small{display:block}
+.door-practice-row b{font-size:12px;margin-bottom:4px}
+.door-practice-row small{font-size:11px;color:#657990;line-height:1.5}
+.door-practice-row em{font-size:10px;color:#68849d;font-style:normal}
+.door-test-panel{text-align:center;padding:32px;max-width:760px;margin:24px auto}
+.door-test-icon{font-size:44px}
+.door-test-panel h2{font-size:24px;margin:10px 0}
+.door-requirements{display:grid;gap:10px;text-align:left;margin:22px 0}
+.door-requirements>div{padding:15px 17px;border-radius:13px;background:#fff6e8;border:1px solid #f1dfbe}
+.door-requirements>div.done{background:#eaf8f0;border-color:#c8ead5}
+.door-requirements b,.door-requirements span{display:block}
+.door-requirements b{font-size:13px}
+.door-requirements span{font-size:12px;color:#64778d;margin-top:4px}
+.door-warning{background:#fff2e8;border:1px solid #f2c99e;color:#93531e;padding:14px;border-radius:12px;font-size:13px;line-height:1.7;margin:18px 0}
+.door-test-panel button:disabled{opacity:.55;cursor:not-allowed}
+@media(max-width:900px){.door-subject-grid{grid-template-columns:1fr}.sidebar{width:160px}}
+@media(max-width:680px){.sidebar{width:100%;height:auto;position:static;padding:8px 12px;border-right:0;border-bottom:1px solid var(--line)}.app-body{display:block}.sidebar .nav-item{width:auto;display:inline-flex;margin:0}.main-content{padding:20px 14px}.door-practice-head{align-items:flex-start;flex-direction:column}.door-practice-row{grid-template-columns:28px 1fr}.door-practice-row em{grid-column:2}}
